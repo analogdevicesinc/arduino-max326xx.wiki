@@ -35,11 +35,11 @@ The MAX32620FTHR board is a rapid development platform designed to help engineer
   * MAXDAP Connector
 
 ## Pinout Diagram
-![](https://github.com/khariya/Collateral/blob/master/diagrams/max32620fthr_pinout.jpg)
+![](https://github.com/maximintegratedmicros/arduino-collateral/blob/master/diagrams/max32620fthr_pinout.jpg)
 
 
 ## Port connectors with PMOD compatibility
-![](https://github.com/khariya/Collateral/blob/master/diagrams/max32620fthr_pmod.jpg)
+![](https://github.com/maximintegratedmicros/arduino-collateral/blob/master/diagrams/max32620fthr_pmod.jpg)
 
 ## Applications
 * Fitness Monitors
