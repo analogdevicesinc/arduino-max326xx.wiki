@@ -29,7 +29,7 @@ The MAX32625MBED provides a convenient platform for evaluating the capabilities 
   * USB Virtual UART
 
 ## Pinout Diagram
-![pinout](https://github.com/khariya/Collateral/blob/master/diagrams/max32625mbed_pinout.jpg)
+![pinout](https://github.com/maximintegratedmicros/arduino-collateral/blob/master/diagrams/max32625mbed_pinout.jpg)
 
 ## Applications
 * Fitness Monitors
