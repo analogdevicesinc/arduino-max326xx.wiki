@@ -3,7 +3,7 @@ The MAX32625MBED provides a convenient platform for evaluating the capabilities 
 
 ## Key Features
 * Arduino-Compatible Headers and mbed Support Enable Rapid Prototyping of Low-Power Embedded Systems
-* [MAX32625](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32625.html) Microcontroller
+* [MAX32625](https://www.maximintegrated.com/en/products/microcontrollers/MAX32625.html) Microcontroller
   * 96MHz ARM Cortex-M4 Microcontroller with FPU
   * 512KB Flash Memory
   * 160KB SRAM
@@ -37,3 +37,4 @@ The MAX32625MBED provides a convenient platform for evaluating the capabilities 
 * Sensor Hubs
 * Sports Watches
 * Wearable Medical Patches
+

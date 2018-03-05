@@ -7,7 +7,7 @@ The MAX32620FTHR board is a rapid development platform designed to help engineer
   * 30 Dual-Voltage GPIO
   * Four 10 bit Analog Inputs
   * +3.3V and +1.8V Supplies
-* [MAX32620](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32620.html) Microcontroller
+* [MAX32620](https://www.maximintegrated.com/en/products/microcontrollers/MAX32620.html) Microcontroller
   * 96MHZ ARM Cortex-M4 with FPU
   * 2048KB Flash, 256KB SRAM
   * Full-Speed USB 2.0
@@ -26,7 +26,7 @@ The MAX32620FTHR board is a rapid development platform designed to help engineer
   * Breadboard Compatible DIP Headers
   * Two 8 bit GPIO Header Sockets
   * Battery Connector
-  * Micro USB Connector
+  * Micro USB Connector	
 * Integrated Peripherals
   * Two RGB Indicator LEDs
   * Two User Push-buttons
@@ -41,9 +41,14 @@ The MAX32620FTHR board is a rapid development platform designed to help engineer
 ## Port connectors with PMOD compatibility
 ![](https://github.com/maximintegratedmicros/arduino-collateral/blob/master/diagrams/max32620fthr_pmod.jpg)
 
+
+## Peripheral Interfaces
+![](https://github.com/maximintegratedmicros/arduino-collateral/blob/master/diagrams/max32620fthr_peripherals.jpg)
+
 ## Applications
 * Fitness Monitors
 * Portable Medical Devices
 * Sensor Hubs
 * Sports Watches
 * Wearable Medical Patches
+
