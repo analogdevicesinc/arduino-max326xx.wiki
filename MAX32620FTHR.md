@@ -22,11 +22,16 @@ The MAX32620FTHR board is a rapid development platform designed to help engineer
   * Analog Monitor Multiplexer
   * 3 Channel LED Current Sink Driver
   * Push Button Monitor
+* [MAX17055](https://www.maximintegrated.com/en/products/power/battery-management/MAX17055.html)
+Fuel Gauge with ModelGauge m5 EZ
+  * No Characterization required
+  * Eliminates Coulomb Counter Drift
+  * 7µA Operating Current
 * Expansion Connections
   * Breadboard Compatible DIP Headers
   * Two 8 bit GPIO Header Sockets
   * Battery Connector
-  * Micro USB Connector	
+  * Micro USB Connector
 * Integrated Peripherals
   * Two RGB Indicator LEDs
   * Two User Push-buttons
@@ -52,3 +57,28 @@ The MAX32620FTHR board is a rapid development platform designed to help engineer
 * Sports Watches
 * Wearable Medical Patches
 
+***
+## Programming the MAX32620FTHR
+The MAX32620FTHR can be programmed in 2 ways:
+#### Native USB Bootloader
+The MAX32620FTHR comes with a bootloader installed out-of-box. This allows the board to program itself without the need of an external adapter.
+#### MAXDAP Programming Adapter
+The MAX32620FTHR can be programmed with a MAXDAP adapter connected by a ribbon cable.  This provides access to a UART and a CMSIS-DAP debug interface.  Using this method will overwrite the bootloader on the MAX32620FTHR.
+
+##### Programming with the Native USB Bootloader:
+* If you have never uploaded any application or just switched from Programming Port mode, simply connect the MAX32620FTHR to the host machine. Otherwise, once the board is plugged in, press and hold the **Boot** button (alternately known as User button), then press and release the **Reset** button. After the LED turns on, release the **Boot** button.
+* Select **MAX32620FTHR(Native USB Port)** under **Tools->Board**.
+* Verify and Upload any program(sketch).
+
+##### Programming with a MAXDAP Programming Adapter:
+* Connect the MAXDAP adapter to the MAX32620FTHR with the ribbon cable provided.
+* Connect both the MAX32620FTHR and the MAXDAP adapter to host machine using two micro USB cables.
+* Select **MAX32620FTHR(Programming Port)** under **Tools->Board**.
+* Verify and Upload any program(sketch). This will overwrite the bootloader if it is present.
+* Press the **Reset** button to run the application.
+
+##### Restoring the Bootloader:
+* Connect the MAXDAP adapter to the MAX32620FTHR as described in "Programming with a MAXDAP Programming Adapter".
+* Go to **Tools** and select **Burn Bootloader**.
+* Disconnect the MAXDAP adapter from the host machine and from the MAX32620FTHR.
+* Follow the steps described in "Programming with the Native USB Bootloader" to apply a new application.
