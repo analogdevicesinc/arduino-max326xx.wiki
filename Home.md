@@ -11,5 +11,3 @@ Check the links in the sidebar for additional information.
   * [MAX32620FTHR](MAX32620FTHR)
   * [MAX32625MBED](MAX32625MBED)
   * [MAX32630FTHR](MAX32630FTHR)
-* In the future:
-  * MAX326xx series
